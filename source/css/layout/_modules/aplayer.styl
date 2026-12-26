@@ -123,6 +123,29 @@ $aplayer-height-lrc= $aplayer-height + $lrc-height - 6
       pointer-events none
       text-shadow -1px -1px 0 #fff
 
+      &.multiline-lyrics {
+        height 92px
+        text-shadow 0 0 3px var(--background-color)
+
+        .aplayer-lrc-contents {
+          position relative
+        }
+
+        p {
+          white-space pre-line
+          overflow-wrap anywhere
+          height auto !important
+          line-height 1.7 !important
+          font-size 18px
+          font-weight 600
+          color var(--first-text-color)
+
+          &.aplayer-lrc-current {
+            color var(--primary-color)
+          }
+        }
+      }
+
       &before,
       &after {
           display none

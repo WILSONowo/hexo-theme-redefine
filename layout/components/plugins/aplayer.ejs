@@ -1,3 +1,7 @@
 <div id="aplayer"></div>
 <%- renderJS('libs/APlayer.min.js') %>
+<% if (theme.plugins.aplayer.type === 'fixed' && theme.plugins.aplayer.multiline_lyrics === true) { %>
+<script src="<%= url_for('js/plugins/aplayer.js') %>"></script>
+<% } else { %>
 <%- renderJS('plugins/aplayer.js') %>
+<% } %>

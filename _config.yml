@@ -456,6 +456,7 @@ plugins:
   aplayer:
     enable: false # Whether to enable
     type: fixed # fixed, mini
+    multiline_lyrics: false # Fixed player only. Show and center translations within 50 ms of the first line.
     audios:
       - name: # audio name
         artist: # audio artist
