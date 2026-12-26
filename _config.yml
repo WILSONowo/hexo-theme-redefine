@@ -122,6 +122,13 @@ fontawesome: # Pro v6.2.1
 # FONTAWESOME <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
+# Optional fixed background on posts, archives and pages. Home pages keep their banner.
+inner_background:
+  enable: false
+  light: "" # Site path (e.g. /images/background.webp) or HTTPS URL
+  dark: "" # Optional dark mode image. Falls back to light.
+  opacity: 80 # Card and footer opacity, 0 (transparent) to 100 (opaque)
+
 # HOME BANNER >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 # Docs: https://redefine-docs.ohevan.com/home/home_banner
 home_banner:

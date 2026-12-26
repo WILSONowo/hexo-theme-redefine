@@ -2,7 +2,16 @@
 <% if (theme.global.preloader === true || theme.global.preloader.enable === true) { %>
 <%- partial('components/header/preloader') %>
 <% } %>
-<main class="page-container" id="swup">
+<% const background = inner_background(); %>
+<main class="page-container<%= background ? ' has-inner-background' : '' %>" id="swup"<% if (background) { %> style="--inner-opacity: <%= background.opacity %>%"<% } %>>
+	<% if (background) { %>
+	<div class="inner-background" aria-hidden="true">
+		<img src="<%= background.light %>" alt="" decoding="async" loading="lazy">
+		<% if (background.dark !== background.light) { %>
+		<img src="<%= background.dark %>" alt="" decoding="async" loading="lazy">
+		<% } %>
+	</div>
+	<% } %>
 
 	<% if (theme.home_banner.enable === true && is_home() && !page.prev) { %>
 	<%- partial('pages/home/home-banner') %>
